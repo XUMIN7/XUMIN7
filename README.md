@@ -14,7 +14,7 @@
 
 <div align="center">
 
-<img src="assets/foss-thanks.svg" alt="Thank you to Linux, Git, GCC, Python, OpenJDK, KDE, Firefox, VLC, LibreOffice, Blender and OpenStreetMap" width="662">
+<img src="assets/foss-thanks.svg" alt="Thank you to GNU, Free Software Foundation, Linux Foundation, Apache, Mozilla, Debian, KDE, Linux, Git, GCC, Python, OpenJDK, Firefox and OBS Studio" width="662">
 
 </div>
 
