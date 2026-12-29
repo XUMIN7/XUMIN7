@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="662" height="64" viewBox="0 0 662 64" role="img" aria-label="Thank you to Linux, Git, GCC, Python, OpenJDK, KDE, Firefox, VLC, LibreOffice, Blender, OpenStreetMap">
+<style>
+text{font:17px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}
+.s{animation:scroll 24s linear infinite}
+@keyframes scroll{to{transform:translateX(-1500px)}}
+@media (prefers-reduced-motion:reduce){.s{animation:none}}
+</style>
+<rect width="662" height="64" rx="14" fill="#0d1117" stroke="#30363d"/>
+<svg x="188" width="460" height="64"><g class="s"><text x="0" y="40" textLength="1476" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#c9d1d9">Linux</tspan><tspan fill="#ffd866">  ✦  </tspan><tspan fill="#39d353">Git</tspan><tspan fill="#ffd866">  ✦  </tspan><tspan fill="#c9d1d9">GCC</tspan><tspan fill="#ffd866">  ✦  </tspan><tspan fill="#39d353">Python</tspan><tspan fill="#ffd866">  ✦  </tspan><tspan fill="#c9d1d9">OpenJDK</tspan><tspan fill="#ffd866">  ✦  </tspan><tspan fill="#39d353">KDE</tspan><tspan fill="#ffd866">  ✦  </tspan><tspan fill="#c9d1d9">Firefox</tspan><tspan fill="#ffd866">  ✦  </tspan><tspan fill="#39d353">VLC</tspan><tspan fill="#ffd866">  ✦  </tspan><tspan fill="#c9d1d9">LibreOffice</tspan><tspan fill="#ffd866">  ✦  </tspan><tspan fill="#39d353">Blender</tspan><tspan fill="#ffd866">  ✦  </tspan><tspan fill="#c9d1d9">OpenStreetMap</tspan><tspan fill="#ffd866">  ✦  </tspan></text><text x="1500" y="40" textLength="1476" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#c9d1d9">Linux</tspan><tspan fill="#ffd866">  ✦  </tspan><tspan fill="#39d353">Git</tspan><tspan fill="#ffd866">  ✦  </tspan><tspan fill="#c9d1d9">GCC</tspan><tspan fill="#ffd866">  ✦  </tspan><tspan fill="#39d353">Python</tspan><tspan fill="#ffd866">  ✦  </tspan><tspan fill="#c9d1d9">OpenJDK</tspan><tspan fill="#ffd866">  ✦  </tspan><tspan fill="#39d353">KDE</tspan><tspan fill="#ffd866">  ✦  </tspan><tspan fill="#c9d1d9">Firefox</tspan><tspan fill="#ffd866">  ✦  </tspan><tspan fill="#39d353">VLC</tspan><tspan fill="#ffd866">  ✦  </tspan><tspan fill="#c9d1d9">LibreOffice</tspan><tspan fill="#ffd866">  ✦  </tspan><tspan fill="#39d353">Blender</tspan><tspan fill="#ffd866">  ✦  </tspan><tspan fill="#c9d1d9">OpenStreetMap</tspan><tspan fill="#ffd866">  ✦  </tspan></text></g></svg>
+<text x="22" y="40" fill="#8b949e">🫡 THANK YOU</text>
+<line x1="176" y1="16" x2="176" y2="48" stroke="#30363d"/>
+</svg>
